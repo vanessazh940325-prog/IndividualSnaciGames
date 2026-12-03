@@ -325,7 +325,7 @@ h2.block-title {
   display: block;
   overflow: hidden;
   border: 1px solid var(--line);
-  aspect-ratio: 355 / 473;
+  aspect-ratio: 4 / 5;
   background: var(--bg-card);
 }
 .wod-tile img { width: 100%; height: 100%; object-fit: cover; display: block; transition: transform .5s ease; }
