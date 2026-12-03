@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Horarios — Snaci Games 2026</title>
+<meta name="description" content="Horarios y heats de Snaci Games 2026, competencia cross individual.">
+<link rel="icon" href="logo.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cinzel+Decorative:wght@700;900&family=Cinzel:wght@500;600;700&family=Barlow:wght@400;500;600;700&family=Space+Mono:wght@400;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css?v=5">
+</head>
+<body>
+    <header class="topbar">
+        <div class="wrap">
+            <a href="index.html" class="brand"><img src="logo.png" alt="">SNACI <span class="gold-text">GAMES</span> <small>2026</small></a>
+            <nav class="nav" id="nav-menu">
+                <a href="index.html">Inicio</a>
+                <a href="leaderboard.html">Leaderboard</a>
+                <a href="workouts.html">Workouts</a>
+                <a href="agenda.html" class="is-active">Horarios</a>
+            </nav>
+            <button class="menu-toggle" id="menu-toggle" aria-label="Abrir menú" aria-expanded="false">
+                <span></span><span></span><span></span>
+            </button>
+        </div>
+    </header>
+    <div class="frieze"></div>
+
+        <section class="lb-header">
+        <div class="wrap">
+            <div class="eyebrow"><span class="dot"></span> Horarios y heats</div>
+            <h2 class="block-title">Agenda</h2>
+        </div>
+    </section>
+
+    <!-- ===================== ANUBIS ===================== -->
+    <section class="block">
+        <div class="wrap">
+            <div class="block-head wod-toggle" data-target="ag-anubis" aria-expanded="false">
+                <div class="head-txt">
+                    <div class="eyebrow"><span class="dot"></span> WOD 1</div>
+                    <h2 class="block-title">Anubis</h2>
+                </div>
+                <span class="chevron-wod">▸</span>
+            </div>
+            <div class="wod-body" id="ag-anubis" data-wod="anubis"></div>
+        </div>
+    </section>
+
+    <!-- ===================== OSIRIS ===================== -->
+    <section class="block accent-osiris">
+        <div class="wrap">
+            <div class="block-head wod-toggle" data-target="ag-osiris" aria-expanded="false">
+                <div class="head-txt">
+                    <div class="eyebrow"><span class="dot"></span> WOD 2</div>
+                    <h2 class="block-title">Osiris</h2>
+                </div>
+                <span class="chevron-wod">▸</span>
+            </div>
+            <div class="wod-body" id="ag-osiris" data-wod="osiris"></div>
+        </div>
+    </section>
+
+    <!-- ===================== APOFIS ===================== -->
+    <section class="block accent-apofis">
+        <div class="wrap">
+            <div class="block-head wod-toggle" data-target="ag-apofis" aria-expanded="false">
+                <div class="head-txt">
+                    <div class="eyebrow"><span class="dot"></span> WOD 3</div>
+                    <h2 class="block-title">Apofis</h2>
+                </div>
+                <span class="chevron-wod">▸</span>
+            </div>
+            <div class="wod-body" id="ag-apofis" data-wod="apofis"></div>
+        </div>
+    </section>
+
+    <!-- ===================== LA FINAL ===================== -->
+    <section class="block">
+        <div class="wrap">
+            <div class="block-head wod-toggle" data-target="ag-final" aria-expanded="false">
+                <div class="head-txt">
+                    <div class="eyebrow"><span class="dot"></span> WOD FINAL</div>
+                    <h2 class="block-title">La Final</h2>
+                </div>
+                <span class="chevron-wod">▸</span>
+            </div>
+            <div class="wod-body" id="ag-final" data-wod="final"></div>
+        </div>
+    </section>
+    <footer>
+        <div class="wrap">
+            <span>© 2026 Snaci Games · Competencia cross individual</span>
+            <span><a href="index.html">Inicio</a> · Margarita 10, Ecatepec de Morelos</span>
+        </div>
+    </footer>
+
+    <script src="data.js?v=5"></script>
+    <script>
+      // Arma las tablas de horarios a partir de data.js (SNACI_DATA + SNACI_AGENDA).
+      // Se ejecuta antes de common.js para que los plegables ya existan.
+      document.querySelectorAll("[data-wod]").forEach(function (box) {
+        var wodId = box.dataset.wod;
+        var horarios = (typeof SNACI_AGENDA !== "undefined" && SNACI_AGENDA[wodId]) || {};
+        box.innerHTML = SNACI_DATA.categorias
+          .filter(function (c) { return c.wods.some(function (w) { return w.id === wodId || w.id.indexOf(wodId + "-") === 0; }); })
+          .map(function (c) {
+            var id = "ag-" + wodId + "-" + c.id;
+            var porCat = horarios[c.id] || {};
+            var filas = c.atletas.map(function (a) {
+              return '<tr><td class="col-athlete">' + a.nombre + '</td><td class="col-horario">' +
+                (porCat[a.nombre] || "Por confirmar") + "</td></tr>";
+            }).join("");
+            return '<div class="cat-block">' +
+              '<div class="cat-toggle wod-toggle" data-target="' + id + '">' +
+                '<h3 class="cat-title">' + c.nombre + '</h3><span class="chevron-wod">▸</span></div>' +
+              '<div class="wod-body" id="' + id + '"><div class="table-scroll no-scroll">' +
+                '<table class="board board-agenda"><thead><tr><th class="col-athlete">Atleta</th><th>Horario</th></tr></thead>' +
+                "<tbody>" + filas + "</tbody></table></div></div></div>";
+          }).join("");
+      });
+    </script>
+    <script src="common.js?v=5"></script>
+</body>
+</html>

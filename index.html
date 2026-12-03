@@ -1,0 +1,151 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Snaci Games 2026 — Competencia Individual</title>
+<meta name="description" content="Snaci Games 2026: competencia cross individual el 5 de diciembre en Snaci Guadiana, Ecatepec. WODs Anubis, Osiris y Apofis. Leaderboard, horarios y ubicación.">
+<link rel="icon" href="logo.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cinzel+Decorative:wght@700;900&family=Cinzel:wght@500;600;700&family=Barlow:wght@400;500;600;700&family=Space+Mono:wght@400;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css?v=5">
+</head>
+<body>
+    <header class="topbar">
+        <div class="wrap">
+            <a href="index.html" class="brand"><img src="logo.png" alt="">SNACI <span class="gold-text">GAMES</span> <small>2026</small></a>
+            <nav class="nav" id="nav-menu">
+                <a href="index.html" class="is-active">Inicio</a>
+                <a href="leaderboard.html">Leaderboard</a>
+                <a href="workouts.html">Workouts</a>
+                <a href="agenda.html">Horarios</a>
+            </nav>
+            <button class="menu-toggle" id="menu-toggle" aria-label="Abrir menú" aria-expanded="false">
+                <span></span><span></span><span></span>
+            </button>
+        </div>
+    </header>
+    <div class="frieze"></div>
+
+    <section class="hero">
+        <!-- Paisaje: sol, pirámides y columnas dibujados en SVG -->
+        <svg class="hero-art" viewBox="0 0 1200 600" preserveAspectRatio="xMidYMax slice" aria-hidden="true">
+            <defs>
+                <linearGradient id="py1" x1="0" x2="1"><stop offset="0" stop-color="#4a2f10"/><stop offset=".5" stop-color="#6b4518"/><stop offset=".5" stop-color="#2c1b08"/><stop offset="1" stop-color="#1e1206"/></linearGradient>
+                <linearGradient id="py2" x1="0" x2="1"><stop offset="0" stop-color="#3a240c"/><stop offset=".5" stop-color="#553612"/><stop offset=".5" stop-color="#231505"/><stop offset="1" stop-color="#170d04"/></linearGradient>
+                <linearGradient id="sand" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#2a1a09"/><stop offset="1" stop-color="#0c0906"/></linearGradient>
+            </defs>
+            <circle cx="860" cy="230" r="120" fill="#f7dc8c" opacity=".16"/>
+            <circle cx="860" cy="230" r="82" fill="#f7dc8c" opacity=".22"/>
+            <polygon points="560,470 800,190 1040,470" fill="url(#py1)"/>
+            <polygon points="900,480 1060,300 1220,480" fill="url(#py2)"/>
+            <polygon points="380,490 500,360 620,490" fill="url(#py2)" opacity=".8"/>
+            <rect x="40" y="120" width="54" height="420" fill="#1a1006" opacity=".85"/>
+            <rect x="30" y="110" width="74" height="18" fill="#24170a" opacity=".9"/>
+            <rect x="130" y="170" width="44" height="370" fill="#1a1006" opacity=".6"/>
+            <rect x="122" y="160" width="60" height="14" fill="#24170a" opacity=".7"/>
+            <path d="M0 470 Q300 440 600 470 T1200 460 V600 H0 Z" fill="url(#sand)"/>
+        </svg>
+
+        <div class="wrap hero-inner">
+            <div>
+                <div class="eyebrow"><span class="dot"></span> Competencia cross · Individual</div>
+                <h1 class="gold-text">Snaci Games <span class="yr">2026</span></h1>
+                <p class="hero-sub">Tres pruebas dignas de los dioses. Anubis, Osiris y Apofis pondrán a prueba tu fuerza, resistencia y carácter. Sábado 5 de diciembre en Snaci Guadiana; el leaderboard se actualiza al momento.</p>
+                <div class="countdown" id="countdown" aria-live="polite"></div>
+                <div class="cta-row">
+                    <a href="leaderboard.html" class="btn btn-primary">Ver leaderboard</a>
+                    <a href="#ubicacion" class="btn btn-ghost">Cómo llegar</a>
+                </div>
+                <div class="stat-strip">
+                    <div class="stat"><div class="n gold-text">03</div><div class="l">WODs + Final</div></div>
+                    <div class="stat"><div class="n gold-text" id="stat-cats">5</div><div class="l">Categorías</div></div>
+                    <div class="stat"><div class="n gold-text">100</div><div class="l">Pts al 1er lugar</div></div>
+                </div>
+            </div>
+            <img class="hero-logo" src="logo.png" alt="Logo Individual Snaci Games">
+        </div>
+    </section>
+    <div class="frieze"></div>
+
+    <section class="block" id="ubicacion">
+        <div class="wrap">
+            <div class="block-head">
+                <div class="eyebrow"><span class="dot"></span> Información</div>
+                <h2 class="block-title">Dónde y cuándo</h2>
+            </div>
+            <div class="card-grid">
+                <div class="card">
+                    <div class="glyph">☥</div>
+                    <h3>Ubicación</h3>
+                    <p><a class="link" href="https://www.google.com/maps/place/snaci+guadiana/data=!4m2!3m1!1s0x85d1fb0047a9aea7:0xf1a9c719a7e4aaca?sa=X&ved=1t:242&ictx=111" target="_blank" rel="noopener">Snaci Guadiana</a></p>
+                    <p class="muted">Margarita 10, Granjas Independencia B,<br>55290 Ecatepec de Morelos, Méx.</p>
+                </div>
+                <div class="card">
+                    <div class="glyph">☀</div>
+                    <h3>Competencia</h3>
+                    <p id="fecha-txt">Sábado 5 de diciembre 2026</p>
+                    <p class="muted" id="inicio-txt">Inicio: 8:00 AM</p>
+                </div>
+                <div class="card">
+                    <div class="glyph">☎</div>
+                    <h3>Contacto</h3>
+                    <p><a class="link" href="tel:5594098038">55 9409 8038</a></p>
+                    <div class="social-row">
+                        <a href="https://facebook.com/p/Snaci-Guadiana-61558093144814/" target="_blank" rel="noopener">Facebook</a>
+                        <a href="https://instagram.com/snaci_games" target="_blank" rel="noopener">Instagram</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="block">
+        <div class="wrap">
+            <div class="block-head">
+                <div class="eyebrow"><span class="dot"></span> Las pruebas</div>
+                <h2 class="block-title">Los WODs</h2>
+            </div>
+            <div class="wod-trio">
+                <a class="wod-tile anubis" href="workouts.html#anubis"><img src="anubis.jpg" alt="WOD Anubis"><span class="tag">WOD 1 · Anubis →</span></a>
+                <a class="wod-tile osiris" href="workouts.html#osiris"><img src="osiris.jpg" alt="WOD Osiris"><span class="tag">WOD 2 · Osiris →</span></a>
+                <a class="wod-tile apofis" href="workouts.html#apofis"><img src="apofis.jpg" alt="WOD Apofis"><span class="tag">WOD 3 · Apofis →</span></a>
+            </div>
+        </div>
+    </section>
+
+    <section class="block">
+        <div class="wrap">
+            <div class="block-head">
+                <div class="eyebrow"><span class="dot"></span> Competencia</div>
+                <h2 class="block-title">Categorías</h2>
+            </div>
+            <div class="cat-grid" id="cat-grid"></div>
+        </div>
+    </section>
+
+    <footer>
+        <div class="wrap">
+            <span>© 2026 Snaci Games · Competencia cross individual</span>
+            <span><a href="leaderboard.html">Leaderboard</a> · Margarita 10, Ecatepec de Morelos</span>
+        </div>
+    </footer>
+
+    <script src="data.js?v=5"></script>
+    <script src="common.js?v=5"></script>
+    <script>
+      const cats = SNACI_DATA.categorias;
+      document.getElementById("stat-cats").textContent = cats.length;
+      document.getElementById("fecha-txt").textContent = SNACI_DATA.evento.fechaTexto;
+      document.getElementById("inicio-txt").textContent = SNACI_DATA.evento.inicioTexto;
+      document.getElementById("cat-grid").innerHTML = cats.map((c, i) => `
+        <a class="cat-card" href="leaderboard.html?cat=${c.id}">
+          <div class="idx">${String(i + 1).padStart(2, "0")}</div>
+          <h3>${c.nombre}</h3>
+          <div class="cnt">${c.atletas.length} ${c.atletas.length === 1 ? "atleta" : "atletas"}</div>
+          <div class="go">Ver leaderboard →</div>
+        </a>`).join("");
+    </script>
+</body>
+</html>

@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Leaderboard — Snaci Games 2026</title>
+<meta name="description" content="Leaderboard en vivo de Snaci Games 2026, competencia cross individual · 5 de diciembre 2026.">
+<link rel="icon" href="logo.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cinzel+Decorative:wght@700;900&family=Cinzel:wght@500;600;700&family=Barlow:wght@400;500;600;700&family=Space+Mono:wght@400;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css?v=5">
+</head>
+<body>
+    <header class="topbar">
+        <div class="wrap">
+            <a href="index.html" class="brand"><img src="logo.png" alt="">SNACI <span class="gold-text">GAMES</span> <small>2026</small></a>
+            <nav class="nav" id="nav-menu">
+                <a href="index.html">Inicio</a>
+                <a href="leaderboard.html" class="is-active">Leaderboard</a>
+                <a href="workouts.html">Workouts</a>
+                <a href="agenda.html">Horarios</a>
+            </nav>
+            <button class="menu-toggle" id="menu-toggle" aria-label="Abrir menú" aria-expanded="false">
+                <span></span><span></span><span></span>
+            </button>
+        </div>
+    </header>
+    <div class="frieze"></div>
+
+    <section class="lb-header">
+        <div class="wrap">
+            <div class="eyebrow"><span class="dot"></span> En vivo · 5 de diciembre 2026</div>
+            <h2 class="block-title" id="cat-title">Leaderboard</h2>
+            <div class="tabs" id="tabs"></div>
+        </div>
+    </section>
+
+    <section class="lb-wrap">
+        <div class="wrap">
+            <div class="table-scroll">
+                <table class="board board-compact" aria-describedby="lb-note">
+                    <caption>Leaderboard de la categoría</caption>
+                    <thead id="board-head"></thead>
+                    <tbody id="board-body"></tbody>
+                </table>
+            </div>
+            <p class="lb-note" id="lb-note">Toca un atleta para ver su resultado en cada WOD. El puesto general lo define quién suma más puntos entre los WODs.</p>
+        </div>
+    </section>
+
+    <footer>
+        <div class="wrap">
+            <span>© 2026 Snaci Games · Competencia cross individual</span>
+            <span><a href="index.html">Inicio</a> · Margarita 10, Ecatepec de Morelos</span>
+        </div>
+    </footer>
+
+    <script src="data.js?v=5"></script>
+    <script src="common.js?v=5"></script>
+    <script src="app.js?v=5"></script>
+</body>
+</html>
