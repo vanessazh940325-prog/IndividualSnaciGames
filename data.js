@@ -18,23 +18,22 @@
   Esa celda aparece en blanco y no afecta el cálculo de los demás.
   Mientras un atleta no tenga NINGÚN resultado, su puesto se ve como "—".
 
-  ⚠ Revisa el "tipo" de cada WOD (time / reps) cuando tengas
-    el detalle oficial de Anubis, Osiris, Apofis y la Final.
+  Anubis por máx reps de Cluster; Osiris por reps; Apofis por tiempo; Final por anunciar.
 */
 
 // WODs que se usan en todas las categorías.
 // Si una categoría tiene WODs distintos, escribe su propia lista "wods".
 const WODS_2026 = [
   // ANUBIS: Time Cap 7 min → 18 Cal Row, 12 Thrusters (unbroken), 18 Burpees OTR, 9 Cal Row
-  //         y después Max Reps Cluster. Se califica en dos partes (como Valhalla en la V4).
-  { id: "anubis-a", label: "ANUBIS · PARTE A", tipo: "time" }, // tiempo del chipper (o reps si no terminó)
-  { id: "anubis-b", label: "ANUBIS · PARTE B", tipo: "reps" }, // reps de Cluster
+  //         y después Max Reps Cluster. Solo cuenta el MÁXIMO de reps de Cluster.
+  { id: "anubis", label: "ANUBIS", tipo: "reps" }, // reps de Cluster
   // OSIRIS: AFAP 7 min → 12 Pull Ups (Av: 6 BMU / 9 CH2B), luego escalera 3-6-9-12...
   //         de DB Power Snatch + Box Jump Over (con 8/6 Cal Air Bike). Se anota el total de reps.
   { id: "osiris", label: "OSIRIS", tipo: "reps" },
   // APOFIS: For Time, cap 8 min → escalera de Wall Balls + Shuttle Runs + Carry/HS Walk + 24 Cal SkiErg.
   //         Si termina: { time: "07:12" }. Si no termina en 8 min: { reps: total de reps }.
   { id: "apofis", label: "APOFIS", tipo: "time" },
+  // FINAL: WOD por anunciar. Cambia "tipo" a "reps" si resulta ser AMRAP.
   { id: "final",  label: "FINAL",  tipo: "time" },
 ];
 
@@ -54,44 +53,10 @@ const SNACI_DATA = {
       wods: WODS_2026,
       atletas: [
         {
-          nombre: "NORMA RENDÓN",
-          box: "Bengala Training",
+          nombre: "REGI NAVA",
+          box: "Diamond CrossFit",
           resultados: {
-            //"anubis-a": { time: "05:45" }, // time o reps
-            //"anubis-b": { reps: 12 },      // reps de Cluster
-            //osiris: { reps: 150 },         // reps
-            //apofis: { time: "06:10" },     // time o reps
-            //final:  { time: "05:30" },     // time o reps
-          },
-        },
-        {
-          nombre: "ANGÉLICA LEYVA",
-          box: "Dragon Cross Z",
-          resultados: {
-            //"anubis-a": { time: "05:45" }, // time o reps
-            //"anubis-b": { reps: 12 },      // reps de Cluster
-            //osiris: { reps: 150 },         // reps
-            //apofis: { time: "06:10" },     // time o reps
-            //final:  { time: "05:30" },     // time o reps
-          },
-        },
-        {
-          nombre: "GREISY ALBARRÁN",
-          box: "Dragon Cross Z",
-          resultados: {
-            //"anubis-a": { time: "05:45" }, // time o reps
-            //"anubis-b": { reps: 12 },      // reps de Cluster
-            //osiris: { reps: 150 },         // reps
-            //apofis: { time: "06:10" },     // time o reps
-            //final:  { time: "05:30" },     // time o reps
-          },
-        },
-        {
-          nombre: "ARACELI CASELIN",
-          box: "Snaci",
-          resultados: {
-            //"anubis-a": { time: "05:45" }, // time o reps
-            //"anubis-b": { reps: 12 },      // reps de Cluster
+            //anubis: { reps: 12 },          // máx reps de Cluster
             //osiris: { reps: 150 },         // reps
             //apofis: { time: "06:10" },     // time o reps
             //final:  { time: "05:30" },     // time o reps
@@ -101,19 +66,117 @@ const SNACI_DATA = {
           nombre: "KARINA ARELLANO",
           box: "Bengala Training",
           resultados: {
-            //"anubis-a": { time: "05:45" }, // time o reps
-            //"anubis-b": { reps: 12 },      // reps de Cluster
+            //anubis: { reps: 12 },          // máx reps de Cluster
             //osiris: { reps: 150 },         // reps
             //apofis: { time: "06:10" },     // time o reps
             //final:  { time: "05:30" },     // time o reps
           },
         },
         {
-          nombre: "REGI NAVA",
-          box: "Diamond",
+          nombre: "GREYSI ALBARRÁN",
+          box: "Dragon Cross",
           resultados: {
-            //"anubis-a": { time: "05:45" }, // time o reps
-            //"anubis-b": { reps: 12 },      // reps de Cluster
+            //anubis: { reps: 12 },          // máx reps de Cluster
+            //osiris: { reps: 150 },         // reps
+            //apofis: { time: "06:10" },     // time o reps
+            //final:  { time: "05:30" },     // time o reps
+          },
+        },
+        {
+          nombre: "ANGÉLICA LEYVA",
+          box: "Dragon Cross",
+          resultados: {
+            //anubis: { reps: 12 },          // máx reps de Cluster
+            //osiris: { reps: 150 },         // reps
+            //apofis: { time: "06:10" },     // time o reps
+            //final:  { time: "05:30" },     // time o reps
+          },
+        },
+        {
+          nombre: "ARACELI CASELIN",
+          box: "Snaci CrossFit",
+          resultados: {
+            //anubis: { reps: 12 },          // máx reps de Cluster
+            //osiris: { reps: 150 },         // reps
+            //apofis: { time: "06:10" },     // time o reps
+            //final:  { time: "05:30" },     // time o reps
+          },
+        },
+        {
+          nombre: "MAGALY BENITO",
+          box: "Snaci CrossFit",
+          resultados: {
+            //anubis: { reps: 12 },          // máx reps de Cluster
+            //osiris: { reps: 150 },         // reps
+            //apofis: { time: "06:10" },     // time o reps
+            //final:  { time: "05:30" },     // time o reps
+          },
+        },
+        {
+          nombre: "LOREIN ROLDÁN",
+          box: "Army's Garage",
+          resultados: {
+            //anubis: { reps: 12 },          // máx reps de Cluster
+            //osiris: { reps: 150 },         // reps
+            //apofis: { time: "06:10" },     // time o reps
+            //final:  { time: "05:30" },     // time o reps
+          },
+        },
+        {
+          nombre: "DIANA ARREDONDO",
+          box: "Snaci CrossFit",
+          resultados: {
+            //anubis: { reps: 12 },          // máx reps de Cluster
+            //osiris: { reps: 150 },         // reps
+            //apofis: { time: "06:10" },     // time o reps
+            //final:  { time: "05:30" },     // time o reps
+          },
+        },
+        {
+          nombre: "NORMA RENDÓN",
+          box: "Bengala Training",
+          resultados: {
+            //anubis: { reps: 12 },          // máx reps de Cluster
+            //osiris: { reps: 150 },         // reps
+            //apofis: { time: "06:10" },     // time o reps
+            //final:  { time: "05:30" },     // time o reps
+          },
+        },
+        {
+          nombre: "PATRICIA REYES",
+          box: "Snaci CrossFit",
+          resultados: {
+            //anubis: { reps: 12 },          // máx reps de Cluster
+            //osiris: { reps: 150 },         // reps
+            //apofis: { time: "06:10" },     // time o reps
+            //final:  { time: "05:30" },     // time o reps
+          },
+        },
+        {
+          nombre: "VICTORIA REYES",
+          box: "Snaci CrossFit",
+          resultados: {
+            //anubis: { reps: 12 },          // máx reps de Cluster
+            //osiris: { reps: 150 },         // reps
+            //apofis: { time: "06:10" },     // time o reps
+            //final:  { time: "05:30" },     // time o reps
+          },
+        },
+        {
+          nombre: "FRIDA ALMANZA",
+          box: "Lezama Cross",
+          resultados: {
+            //anubis: { reps: 12 },          // máx reps de Cluster
+            //osiris: { reps: 150 },         // reps
+            //apofis: { time: "06:10" },     // time o reps
+            //final:  { time: "05:30" },     // time o reps
+          },
+        },
+        {
+          nombre: "EVELIN TAVARES",
+          box: "Snaci CrossFit",
+          resultados: {
+            //anubis: { reps: 12 },          // máx reps de Cluster
             //osiris: { reps: 150 },         // reps
             //apofis: { time: "06:10" },     // time o reps
             //final:  { time: "05:30" },     // time o reps
@@ -129,91 +192,113 @@ const SNACI_DATA = {
       wods: WODS_2026,
       atletas: [
         {
-          nombre: "MAURICIO RAÚL",
-          box: "Snaci",
+          nombre: "MISAR MENDOZA",
+          box: "Army's Garage",
           resultados: {
-            //"anubis-a": { time: "05:45" },
-            //"anubis-b": { reps: 12 },
-            //osiris: { reps: 150 },
-            //apofis: { time: "06:10" },
-            //final:  { time: "05:30" },
+            //anubis: { reps: 12 },          // máx reps de Cluster
+            //osiris: { reps: 150 },         // reps
+            //apofis: { time: "06:10" },     // time o reps
+            //final:  { time: "05:30" },     // time o reps
+          },
+        },
+        {
+          nombre: "ELIHÚ RAMÍREZ",
+          box: "Beauty",
+          resultados: {
+            //anubis: { reps: 12 },          // máx reps de Cluster
+            //osiris: { reps: 150 },         // reps
+            //apofis: { time: "06:10" },     // time o reps
+            //final:  { time: "05:30" },     // time o reps
+          },
+        },
+        {
+          nombre: "ALAN GUTIÉRREZ",
+          box: "Ajolocross",
+          resultados: {
+            //anubis: { reps: 12 },          // máx reps de Cluster
+            //osiris: { reps: 150 },         // reps
+            //apofis: { time: "06:10" },     // time o reps
+            //final:  { time: "05:30" },     // time o reps
+          },
+        },
+        {
+          nombre: "CARLOS REGALADO",
+          box: "Snaci CrossFit",
+          resultados: {
+            //anubis: { reps: 12 },          // máx reps de Cluster
+            //osiris: { reps: 150 },         // reps
+            //apofis: { time: "06:10" },     // time o reps
+            //final:  { time: "05:30" },     // time o reps
+          },
+        },
+        {
+          nombre: "KAROL ALBARRÁN",
+          box: "Dragon Cross",
+          resultados: {
+            //anubis: { reps: 12 },          // máx reps de Cluster
+            //osiris: { reps: 150 },         // reps
+            //apofis: { time: "06:10" },     // time o reps
+            //final:  { time: "05:30" },     // time o reps
+          },
+        },
+        {
+          nombre: "DANIEL ALBARRÁN",
+          box: "Dragon Cross",
+          resultados: {
+            //anubis: { reps: 12 },          // máx reps de Cluster
+            //osiris: { reps: 150 },         // reps
+            //apofis: { time: "06:10" },     // time o reps
+            //final:  { time: "05:30" },     // time o reps
           },
         },
         {
           nombre: "MIGUEL RENDÓN",
           box: "Bengala Training",
           resultados: {
-            //"anubis-a": { time: "05:45" },
-            //"anubis-b": { reps: 12 },
-            //osiris: { reps: 150 },
-            //apofis: { time: "06:10" },
-            //final:  { time: "05:30" },
+            //anubis: { reps: 12 },          // máx reps de Cluster
+            //osiris: { reps: 150 },         // reps
+            //apofis: { time: "06:10" },     // time o reps
+            //final:  { time: "05:30" },     // time o reps
           },
         },
         {
-          nombre: "EDGAR GUTIÉRREZ",
-          box: "Diamond",
+          nombre: "MAURICIO RAÚL",
+          box: "Snaci CrossFit",
           resultados: {
-            //"anubis-a": { time: "05:45" },
-            //"anubis-b": { reps: 12 },
-            //osiris: { reps: 150 },
-            //apofis: { time: "06:10" },
-            //final:  { time: "05:30" },
+            //anubis: { reps: 12 },          // máx reps de Cluster
+            //osiris: { reps: 150 },         // reps
+            //apofis: { time: "06:10" },     // time o reps
+            //final:  { time: "05:30" },     // time o reps
           },
         },
         {
-          nombre: "DANIEL ALBARRÁN",
-          box: "Dragon Cross Z",
+          nombre: "OMAR ORTEGA",
+          box: "Snaci CrossFit",
           resultados: {
-            //"anubis-a": { time: "05:45" },
-            //"anubis-b": { reps: 12 },
-            //osiris: { reps: 150 },
-            //apofis: { time: "06:10" },
-            //final:  { time: "05:30" },
+            //anubis: { reps: 12 },          // máx reps de Cluster
+            //osiris: { reps: 150 },         // reps
+            //apofis: { time: "06:10" },     // time o reps
+            //final:  { time: "05:30" },     // time o reps
           },
         },
         {
-          nombre: "KAROL LARES",
-          box: "Dragon Cross Z",
+          nombre: "JOHAN ÁLVARES",
+          box: "Centuriones",
           resultados: {
-            //"anubis-a": { time: "05:45" },
-            //"anubis-b": { reps: 12 },
-            //osiris: { reps: 150 },
-            //apofis: { time: "06:10" },
-            //final:  { time: "05:30" },
+            //anubis: { reps: 12 },          // máx reps de Cluster
+            //osiris: { reps: 150 },         // reps
+            //apofis: { time: "06:10" },     // time o reps
+            //final:  { time: "05:30" },     // time o reps
           },
         },
         {
-          nombre: "CARLOS REGALADO",
-          box: "Snaci",
+          nombre: "JUAN CASTILLO",
+          box: "Snaci CrossFit",
           resultados: {
-            //"anubis-a": { time: "05:45" },
-            //"anubis-b": { reps: 12 },
-            //osiris: { reps: 150 },
-            //apofis: { time: "06:10" },
-            //final:  { time: "05:30" },
-          },
-        },
-        {
-          nombre: "MIZAR MENDOZA",
-          box: "Army's Garage",
-          resultados: {
-            //"anubis-a": { time: "05:45" },
-            //"anubis-b": { reps: 12 },
-            //osiris: { reps: 150 },
-            //apofis: { time: "06:10" },
-            //final:  { time: "05:30" },
-          },
-        },
-        {
-          nombre: "ELIHÚ RAMÍREZ",
-          box: "Beauty & Beast",
-          resultados: {
-            //"anubis-a": { time: "05:45" },
-            //"anubis-b": { reps: 12 },
-            //osiris: { reps: 150 },
-            //apofis: { time: "06:10" },
-            //final:  { time: "05:30" },
+            //anubis: { reps: 12 },          // máx reps de Cluster
+            //osiris: { reps: 150 },         // reps
+            //apofis: { time: "06:10" },     // time o reps
+            //final:  { time: "05:30" },     // time o reps
           },
         },
       ],
@@ -226,14 +311,33 @@ const SNACI_DATA = {
       wods: WODS_2026,
       atletas: [
         {
-          nombre: "VALERIA MUÑOZ",
-          box: "Snaci",
+          nombre: "DANIELA MARITZA AGUILAR",
+          box: "Snaci CrossFit",
           resultados: {
-            //"anubis-a": { time: "05:45" },
-            //"anubis-b": { reps: 12 },
-            //osiris: { reps: 150 },
-            //apofis: { time: "06:10" },
-            //final:  { time: "05:30" },
+            //anubis: { reps: 12 },          // máx reps de Cluster
+            //osiris: { reps: 150 },         // reps
+            //apofis: { time: "06:10" },     // time o reps
+            //final:  { time: "05:30" },     // time o reps
+          },
+        },
+        {
+          nombre: "VALERIA MUÑOZ",
+          box: "Snaci CrossFit",
+          resultados: {
+            //anubis: { reps: 12 },          // máx reps de Cluster
+            //osiris: { reps: 150 },         // reps
+            //apofis: { time: "06:10" },     // time o reps
+            //final:  { time: "05:30" },     // time o reps
+          },
+        },
+        {
+          nombre: "NATALIA ROMERO",
+          box: "Snaci CrossFit",
+          resultados: {
+            //anubis: { reps: 12 },          // máx reps de Cluster
+            //osiris: { reps: 150 },         // reps
+            //apofis: { time: "06:10" },     // time o reps
+            //final:  { time: "05:30" },     // time o reps
           },
         },
       ],
@@ -246,22 +350,89 @@ const SNACI_DATA = {
       wods: WODS_2026,
       atletas: [
         {
-          nombre: "CÉSAR VELASCO",
-          box: "Snaci",
+          nombre: "VÍCTOR ALBARRÁN",
+          box: "Dragon Cross",
           resultados: {
-            //"anubis-a": { time: "05:45" }, // time o reps
-            //"anubis-b": { reps: 12 },      // reps de Cluster
+            //anubis: { reps: 12 },          // máx reps de Cluster
             //osiris: { reps: 150 },         // reps
             //apofis: { time: "06:10" },     // time o reps
             //final:  { time: "05:30" },     // time o reps
           },
         },
         {
-          nombre: "VÍCTOR ALBARRÁN",
-          box: "Dragon Cross Z",
+          nombre: "DIEGO HIRAM",
+          box: "Snaci CrossFit",
           resultados: {
-            //"anubis-a": { time: "05:45" }, // time o reps
-            //"anubis-b": { reps: 12 },      // reps de Cluster
+            //anubis: { reps: 12 },          // máx reps de Cluster
+            //osiris: { reps: 150 },         // reps
+            //apofis: { time: "06:10" },     // time o reps
+            //final:  { time: "05:30" },     // time o reps
+          },
+        },
+        {
+          nombre: "CÉSAR VELASCO",
+          box: "Snaci CrossFit",
+          resultados: {
+            //anubis: { reps: 12 },          // máx reps de Cluster
+            //osiris: { reps: 150 },         // reps
+            //apofis: { time: "06:10" },     // time o reps
+            //final:  { time: "05:30" },     // time o reps
+          },
+        },
+        {
+          nombre: "PEDRO NARVÁEZ",
+          box: "Snaci CrossFit",
+          resultados: {
+            //anubis: { reps: 12 },          // máx reps de Cluster
+            //osiris: { reps: 150 },         // reps
+            //apofis: { time: "06:10" },     // time o reps
+            //final:  { time: "05:30" },     // time o reps
+          },
+        },
+        {
+          nombre: "ALFREDO LECHUGA",
+          box: "Snaci CrossFit",
+          resultados: {
+            //anubis: { reps: 12 },          // máx reps de Cluster
+            //osiris: { reps: 150 },         // reps
+            //apofis: { time: "06:10" },     // time o reps
+            //final:  { time: "05:30" },     // time o reps
+          },
+        },
+        {
+          nombre: "LUIS PACHECO",
+          box: "Snaci CrossFit",
+          resultados: {
+            //anubis: { reps: 12 },          // máx reps de Cluster
+            //osiris: { reps: 150 },         // reps
+            //apofis: { time: "06:10" },     // time o reps
+            //final:  { time: "05:30" },     // time o reps
+          },
+        },
+      ],
+    },
+
+    /*---------- AVANZADOS FEMENIL ----------*/
+    {
+      id: "avanzados-femenil",
+      nombre: "Avanzados Femenil",
+      wods: WODS_2026,
+      atletas: [
+        {
+          nombre: "MAFER CASTILLO",
+          box: "Snaci CrossFit",
+          resultados: {
+            //anubis: { reps: 12 },          // máx reps de Cluster
+            //osiris: { reps: 150 },         // reps
+            //apofis: { time: "06:10" },     // time o reps
+            //final:  { time: "05:30" },     // time o reps
+          },
+        },
+        {
+          nombre: "ALEXIA LAGUNAS",
+          box: "Snaci CrossFit",
+          resultados: {
+            //anubis: { reps: 12 },          // máx reps de Cluster
             //osiris: { reps: 150 },         // reps
             //apofis: { time: "06:10" },     // time o reps
             //final:  { time: "05:30" },     // time o reps
@@ -277,11 +448,20 @@ const SNACI_DATA = {
       wods: WODS_2026,
       atletas: [
         {
-          nombre: "LÁZARO GHERAS",
-          box: "Diamond",
+          nombre: "LÁZARO GERAS",
+          box: "Diamond CrossFit",
           resultados: {
-            //"anubis-a": { time: "05:45" }, // time o reps
-            //"anubis-b": { reps: 12 },      // reps de Cluster
+            //anubis: { reps: 12 },          // máx reps de Cluster
+            //osiris: { reps: 150 },         // reps
+            //apofis: { time: "06:10" },     // time o reps
+            //final:  { time: "05:30" },     // time o reps
+          },
+        },
+        {
+          nombre: "ALEJANDRO OJEDA",
+          box: "CLF CrossFit",
+          resultados: {
+            //anubis: { reps: 12 },          // máx reps de Cluster
             //osiris: { reps: 150 },         // reps
             //apofis: { time: "06:10" },     // time o reps
             //final:  { time: "05:30" },     // time o reps
@@ -289,21 +469,29 @@ const SNACI_DATA = {
         },
         {
           nombre: "ALDO MARTÍNEZ",
-          box: "Snaci",
+          box: "Snaci CrossFit",
           resultados: {
-            //"anubis-a": { time: "05:45" }, // time o reps
-            //"anubis-b": { reps: 12 },      // reps de Cluster
+            //anubis: { reps: 12 },          // máx reps de Cluster
             //osiris: { reps: 150 },         // reps
             //apofis: { time: "06:10" },     // time o reps
             //final:  { time: "05:30" },     // time o reps
           },
         },
         {
-          nombre: "ERNESTO JIMÉNEZ",
-          box: "Snaci",
+          nombre: "ERNESTO MORALES",
+          box: "Snaci CrossFit",
           resultados: {
-            //"anubis-a": { time: "05:45" }, // time o reps
-            //"anubis-b": { reps: 12 },      // reps de Cluster
+            //anubis: { reps: 12 },          // máx reps de Cluster
+            //osiris: { reps: 150 },         // reps
+            //apofis: { time: "06:10" },     // time o reps
+            //final:  { time: "05:30" },     // time o reps
+          },
+        },
+        {
+          nombre: "JULIO MELCHOR",
+          box: "Snaci CrossFit",
+          resultados: {
+            //anubis: { reps: 12 },          // máx reps de Cluster
             //osiris: { reps: 150 },         // reps
             //apofis: { time: "06:10" },     // time o reps
             //final:  { time: "05:30" },     // time o reps
@@ -316,15 +504,71 @@ const SNACI_DATA = {
 
 /* ===================================================================
    HORARIOS (página agenda.html)
-   Por cada WOD y categoría, el horario de cada atleta.
-   Si un atleta no aparece aquí, se muestra "Por confirmar".
-   Formato libre, por ejemplo: "9:00 AM / Heat 1 / Carril 2"
+   - heats: quién va en cada heat (el mismo heat en los 3 WODs).
+   - bloques: a qué hora sale cada heat, en qué WOD y en qué escenario.
+     "grupos" permite juntar heats de varias categorías en la misma salida.
+   Los nombres deben coincidir EXACTO con los de "atletas".
+   Reglas usadas: heats de 5, 2 min entre heats, 5 min al cambiar de categoría.
+   Anubis y Osiris (7 min) en 2 escenarios a la vez; Apofis (8 min) en 1 escenario.
+   Termina Anubis/Osiris: 10:01 AM · Apofis 10:30 AM – 12:20 PM
+   Intermedias Femenil y Avanzadas Femenil comparten heat (cada una con su peso y su leaderboard).
    =================================================================== */
 const SNACI_AGENDA = {
-  anubis: {
-    // "principiantes-femenil": { "NORMA RENDÓN": "8:00 AM / Heat 1 / Carril 1" },
+  heats: {
+    "principiantes-femenil": [
+      ["REGI NAVA", "KARINA ARELLANO", "GREYSI ALBARRÁN", "ANGÉLICA LEYVA", "ARACELI CASELIN"],
+      ["MAGALY BENITO", "LOREIN ROLDÁN", "DIANA ARREDONDO", "NORMA RENDÓN"],
+      ["PATRICIA REYES", "VICTORIA REYES", "FRIDA ALMANZA", "EVELIN TAVARES"],
+    ],
+    "principiantes-varonil": [
+      ["MISAR MENDOZA", "ELIHÚ RAMÍREZ", "ALAN GUTIÉRREZ", "CARLOS REGALADO"],
+      ["KAROL ALBARRÁN", "DANIEL ALBARRÁN", "MIGUEL RENDÓN", "MAURICIO RAÚL"],
+      ["OMAR ORTEGA", "JOHAN ÁLVARES", "JUAN CASTILLO"],
+    ],
+    "intermedios-femenil": [
+      ["DANIELA MARITZA AGUILAR", "VALERIA MUÑOZ", "NATALIA ROMERO"],
+    ],
+    "intermedios-varonil": [
+      ["VÍCTOR ALBARRÁN", "DIEGO HIRAM", "CÉSAR VELASCO"],
+      ["PEDRO NARVÁEZ", "ALFREDO LECHUGA", "LUIS PACHECO"],
+    ],
+    "avanzados-femenil": [
+      ["MAFER CASTILLO", "ALEXIA LAGUNAS"],
+    ],
+    "avanzados-varonil": [
+      ["LÁZARO GERAS", "ALEJANDRO OJEDA", "ALDO MARTÍNEZ", "ERNESTO MORALES", "JULIO MELCHOR"],
+    ],
   },
-  osiris: {},
-  apofis: {},
-  final: {},
+  bloques: [
+    { hora: "8:00 AM", wod: "anubis", escenario: "Escenario 1", grupos: [{ categoria: "principiantes-femenil", heat: 1 }] },
+    { hora: "8:00 AM", wod: "osiris", escenario: "Escenario 2", grupos: [{ categoria: "principiantes-varonil", heat: 1 }] },
+    { hora: "8:09 AM", wod: "anubis", escenario: "Escenario 1", grupos: [{ categoria: "principiantes-femenil", heat: 2 }] },
+    { hora: "8:09 AM", wod: "osiris", escenario: "Escenario 2", grupos: [{ categoria: "principiantes-varonil", heat: 2 }] },
+    { hora: "8:18 AM", wod: "anubis", escenario: "Escenario 1", grupos: [{ categoria: "principiantes-femenil", heat: 3 }] },
+    { hora: "8:18 AM", wod: "osiris", escenario: "Escenario 2", grupos: [{ categoria: "principiantes-varonil", heat: 3 }] },
+    { hora: "8:30 AM", wod: "anubis", escenario: "Escenario 1", grupos: [{ categoria: "intermedios-femenil", heat: 1 }, { categoria: "avanzados-femenil", heat: 1 }] },
+    { hora: "8:30 AM", wod: "osiris", escenario: "Escenario 2", grupos: [{ categoria: "intermedios-varonil", heat: 1 }] },
+    { hora: "8:39 AM", wod: "osiris", escenario: "Escenario 2", grupos: [{ categoria: "intermedios-varonil", heat: 2 }] },
+    { hora: "8:51 AM", wod: "osiris", escenario: "Escenario 2", grupos: [{ categoria: "avanzados-varonil", heat: 1 }] },
+    { hora: "9:03 AM", wod: "anubis", escenario: "Escenario 1", grupos: [{ categoria: "principiantes-varonil", heat: 1 }] },
+    { hora: "9:03 AM", wod: "osiris", escenario: "Escenario 2", grupos: [{ categoria: "principiantes-femenil", heat: 1 }] },
+    { hora: "9:12 AM", wod: "anubis", escenario: "Escenario 1", grupos: [{ categoria: "principiantes-varonil", heat: 2 }] },
+    { hora: "9:12 AM", wod: "osiris", escenario: "Escenario 2", grupos: [{ categoria: "principiantes-femenil", heat: 2 }] },
+    { hora: "9:21 AM", wod: "anubis", escenario: "Escenario 1", grupos: [{ categoria: "principiantes-varonil", heat: 3 }] },
+    { hora: "9:21 AM", wod: "osiris", escenario: "Escenario 2", grupos: [{ categoria: "principiantes-femenil", heat: 3 }] },
+    { hora: "9:33 AM", wod: "anubis", escenario: "Escenario 1", grupos: [{ categoria: "intermedios-varonil", heat: 1 }] },
+    { hora: "9:33 AM", wod: "osiris", escenario: "Escenario 2", grupos: [{ categoria: "intermedios-femenil", heat: 1 }, { categoria: "avanzados-femenil", heat: 1 }] },
+    { hora: "9:42 AM", wod: "anubis", escenario: "Escenario 1", grupos: [{ categoria: "intermedios-varonil", heat: 2 }] },
+    { hora: "9:54 AM", wod: "anubis", escenario: "Escenario 1", grupos: [{ categoria: "avanzados-varonil", heat: 1 }] },
+    { hora: "10:30 AM", wod: "apofis", escenario: "Escenario único", grupos: [{ categoria: "principiantes-femenil", heat: 1 }] },
+    { hora: "10:40 AM", wod: "apofis", escenario: "Escenario único", grupos: [{ categoria: "principiantes-femenil", heat: 2 }] },
+    { hora: "10:50 AM", wod: "apofis", escenario: "Escenario único", grupos: [{ categoria: "principiantes-femenil", heat: 3 }] },
+    { hora: "11:03 AM", wod: "apofis", escenario: "Escenario único", grupos: [{ categoria: "principiantes-varonil", heat: 1 }] },
+    { hora: "11:13 AM", wod: "apofis", escenario: "Escenario único", grupos: [{ categoria: "principiantes-varonil", heat: 2 }] },
+    { hora: "11:23 AM", wod: "apofis", escenario: "Escenario único", grupos: [{ categoria: "principiantes-varonil", heat: 3 }] },
+    { hora: "11:36 AM", wod: "apofis", escenario: "Escenario único", grupos: [{ categoria: "intermedios-femenil", heat: 1 }, { categoria: "avanzados-femenil", heat: 1 }] },
+    { hora: "11:49 AM", wod: "apofis", escenario: "Escenario único", grupos: [{ categoria: "intermedios-varonil", heat: 1 }] },
+    { hora: "11:59 AM", wod: "apofis", escenario: "Escenario único", grupos: [{ categoria: "intermedios-varonil", heat: 2 }] },
+    { hora: "12:12 PM", wod: "apofis", escenario: "Escenario único", grupos: [{ categoria: "avanzados-varonil", heat: 1 }] },
+  ],
 };
