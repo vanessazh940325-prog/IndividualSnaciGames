@@ -57,7 +57,7 @@ const SNACI_DATA = {
           box: "Diamond CrossFit",
           resultados: {
             anubis: { reps: 64 },          // total de reps
-            //osiris: { reps: 150 },         // reps
+            osiris: { reps: 102 },         // reps
             //apofis: { time: "06:10" },     // time o reps
             //final:  { time: "05:30" },     // time o reps
           },
@@ -67,7 +67,7 @@ const SNACI_DATA = {
           box: "Bengala Training",
           resultados: {
             anubis: { reps: 81 },          // total de reps
-            //osiris: { reps: 150 },         // reps
+            osiris: { reps: 99 },         // reps
             //apofis: { time: "06:10" },     // time o reps
             //final:  { time: "05:30" },     // time o reps
           },
@@ -77,7 +77,7 @@ const SNACI_DATA = {
           box: "Dragon Cross",
           resultados: {
             anubis: { reps: 74 },          // total de reps
-            //osiris: { reps: 150 },         // reps
+            osiris: { reps: 105 },         // reps
             //apofis: { time: "06:10" },     // time o reps
             //final:  { time: "05:30" },     // time o reps
           },
@@ -87,7 +87,7 @@ const SNACI_DATA = {
           box: "Dragon Cross",
           resultados: {
             anubis: { reps: 74 },          // total de reps
-            //osiris: { reps: 150 },         // reps
+            osiris: { reps: 144 },         // reps
             //apofis: { time: "06:10" },     // time o reps
             //final:  { time: "05:30" },     // time o reps
           },
@@ -97,7 +97,7 @@ const SNACI_DATA = {
           box: "Snaci CrossFit",
           resultados: {
             anubis: { reps: 68 },          // total de reps
-            //osiris: { reps: 150 },         // reps
+            osiris: { reps: 131 },         // reps
             //apofis: { time: "06:10" },     // time o reps
             //final:  { time: "05:30" },     // time o reps
           },
@@ -195,7 +195,7 @@ const SNACI_DATA = {
           nombre: "MISAR MENDOZA",
           box: "Army's Garage",
           resultados: {
-            //anubis: { reps: 69 },          // total de reps
+            anubis: { reps: 86 },          // total de reps
             osiris: { reps: 140 },         // reps
             //apofis: { time: "06:10" },     // time o reps
             //final:  { time: "05:30" },     // time o reps
@@ -205,7 +205,7 @@ const SNACI_DATA = {
           nombre: "ELIHÚ RAMÍREZ",
           box: "Beauty",
           resultados: {
-            //anubis: { reps: 69 },          // total de reps
+            anubis: { reps: 85 },          // total de reps
             osiris: { reps: 177 },         // reps
             //apofis: { time: "06:10" },     // time o reps
             //final:  { time: "05:30" },     // time o reps
@@ -215,7 +215,7 @@ const SNACI_DATA = {
           nombre: "ALAN GUTIÉRREZ",
           box: "Ajolocross",
           resultados: {
-            //anubis: { reps: 69 },          // total de reps
+            anubis: { reps: 78 },          // total de reps
             osiris: { reps: 122 },         // reps
             //apofis: { time: "06:10" },     // time o reps
             //final:  { time: "05:30" },     // time o reps
@@ -225,7 +225,7 @@ const SNACI_DATA = {
           nombre: "CARLOS REGALADO",
           box: "Snaci CrossFit",
           resultados: {
-            //anubis: { reps: 69 },          // total de reps
+            anubis: { reps: 79 },          // total de reps
             osiris: { reps: 149 },         // reps
             //apofis: { time: "06:10" },     // time o reps
             //final:  { time: "05:30" },     // time o reps
