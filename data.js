@@ -472,7 +472,7 @@ const SNACI_DATA = {
           box: "Diamond CrossFit",
           resultados: {
             //anubis: { reps: 69 },          // total de reps
-            //osiris: { reps: 150 },         // reps
+            osiris: { reps: 94 },         // reps
             //apofis: { time: "06:10" },     // time o reps
             //final:  { time: "05:30" },     // time o reps
           },
@@ -482,7 +482,7 @@ const SNACI_DATA = {
           box: "CLF CrossFit",
           resultados: {
             //anubis: { reps: 69 },          // total de reps
-            //osiris: { reps: 150 },         // reps
+            osiris: { reps: 113 },         // reps
             //apofis: { time: "06:10" },     // time o reps
             //final:  { time: "05:30" },     // time o reps
           },
@@ -492,7 +492,7 @@ const SNACI_DATA = {
           box: "Snaci CrossFit",
           resultados: {
             //anubis: { reps: 69 },          // total de reps
-            //osiris: { reps: 150 },         // reps
+            osiris: { reps: 118 },         // reps
             //apofis: { time: "06:10" },     // time o reps
             //final:  { time: "05:30" },     // time o reps
           },
@@ -502,7 +502,7 @@ const SNACI_DATA = {
           box: "Snaci CrossFit",
           resultados: {
             //anubis: { reps: 69 },          // total de reps
-            //osiris: { reps: 150 },         // reps
+            osiris: { reps: 109 },         // reps
             //apofis: { time: "06:10" },     // time o reps
             //final:  { time: "05:30" },     // time o reps
           },
@@ -512,7 +512,7 @@ const SNACI_DATA = {
           box: "Snaci CrossFit",
           resultados: {
             //anubis: { reps: 69 },          // total de reps
-            //osiris: { reps: 150 },         // reps
+            osiris: { reps: 96 },         // reps
             //apofis: { time: "06:10" },     // time o reps
             //final:  { time: "05:30" },     // time o reps
           },
