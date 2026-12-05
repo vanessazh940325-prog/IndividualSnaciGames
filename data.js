@@ -146,7 +146,7 @@ const SNACI_DATA = {
           nombre: "PATRICIA REYES",
           box: "Snaci CrossFit",
           resultados: {
-            //anubis: { reps: 69 },          // total de reps
+            anubis: { reps: 71 },          // total de reps
             //osiris: { reps: 150 },         // reps
             //apofis: { time: "06:10" },     // time o reps
             //final:  { time: "05:30" },     // time o reps
@@ -156,7 +156,7 @@ const SNACI_DATA = {
           nombre: "VICTORIA REYES",
           box: "Snaci CrossFit",
           resultados: {
-            //anubis: { reps: 69 },          // total de reps
+            anubis: { reps: 73 },          // total de reps
             //osiris: { reps: 150 },         // reps
             //apofis: { time: "06:10" },     // time o reps
             //final:  { time: "05:30" },     // time o reps
@@ -166,7 +166,7 @@ const SNACI_DATA = {
           nombre: "FRIDA ALMANZA",
           box: "Lezama Cross",
           resultados: {
-            //anubis: { reps: 69 },          // total de reps
+            anubis: { reps: 79 },          // total de reps
             //osiris: { reps: 150 },         // reps
             //apofis: { time: "06:10" },     // time o reps
             //final:  { time: "05:30" },     // time o reps
@@ -176,7 +176,7 @@ const SNACI_DATA = {
           nombre: "EVELIN TAVARES",
           box: "Snaci CrossFit",
           resultados: {
-            //anubis: { reps: 69 },          // total de reps
+            anubis: { reps: 71 },          // total de reps
             //osiris: { reps: 150 },         // reps
             //apofis: { time: "06:10" },     // time o reps
             //final:  { time: "05:30" },     // time o reps
@@ -276,7 +276,7 @@ const SNACI_DATA = {
           box: "Snaci CrossFit",
           resultados: {
             //anubis: { reps: 69 },          // total de reps
-            //osiris: { reps: 150 },         // reps
+            osiris: { reps: 152 },         // reps
             //apofis: { time: "06:10" },     // time o reps
             //final:  { time: "05:30" },     // time o reps
           },
@@ -286,7 +286,7 @@ const SNACI_DATA = {
           box: "Centuriones",
           resultados: {
             //anubis: { reps: 69 },          // total de reps
-            //osiris: { reps: 150 },         // reps
+            osiris: { reps: 135 },         // reps
             //apofis: { time: "06:10" },     // time o reps
             //final:  { time: "05:30" },     // time o reps
           },
@@ -296,7 +296,7 @@ const SNACI_DATA = {
           box: "Snaci CrossFit",
           resultados: {
             //anubis: { reps: 69 },          // total de reps
-            //osiris: { reps: 150 },         // reps
+            osiris: { reps: 157 },         // reps
             //apofis: { time: "06:10" },     // time o reps
             //final:  { time: "05:30" },     // time o reps
           },
@@ -306,7 +306,7 @@ const SNACI_DATA = {
           box: "Army's Garage",
           resultados: {
             //anubis: { reps: 69 },          // total de reps
-            //osiris: { reps: 150 },         // reps
+            osiris: { reps: 145 },         // reps
             //apofis: { time: "06:10" },     // time o reps
             //final:  { time: "05:30" },     // time o reps
           },
@@ -324,7 +324,7 @@ const SNACI_DATA = {
           nombre: "DANIELA MARITZA AGUILAR",
           box: "Snaci CrossFit",
           resultados: {
-            //anubis: { reps: 69 },          // total de reps
+            anubis: { reps: 74 },          // total de reps
             //osiris: { reps: 150 },         // reps
             //apofis: { time: "06:10" },     // time o reps
             //final:  { time: "05:30" },     // time o reps
@@ -334,7 +334,7 @@ const SNACI_DATA = {
           nombre: "VALERIA MUÑOZ",
           box: "Snaci CrossFit",
           resultados: {
-            //anubis: { reps: 69 },          // total de reps
+            anubis: { reps: 68 },          // total de reps
             //osiris: { reps: 150 },         // reps
             //apofis: { time: "06:10" },     // time o reps
             //final:  { time: "05:30" },     // time o reps
@@ -344,7 +344,7 @@ const SNACI_DATA = {
           nombre: "NATALIA ROMERO",
           box: "Snaci CrossFit",
           resultados: {
-            //anubis: { reps: 69 },          // total de reps
+            anubis: { reps: 70 },          // total de reps
             //osiris: { reps: 150 },         // reps
             //apofis: { time: "06:10" },     // time o reps
             //final:  { time: "05:30" },     // time o reps
@@ -364,7 +364,7 @@ const SNACI_DATA = {
           box: "Dragon Cross",
           resultados: {
             //anubis: { reps: 69 },          // total de reps
-            //osiris: { reps: 150 },         // reps
+            osiris: { reps: 108 },         // reps
             //apofis: { time: "06:10" },     // time o reps
             //final:  { time: "05:30" },     // time o reps
           },
@@ -374,7 +374,7 @@ const SNACI_DATA = {
           box: "Snaci CrossFit",
           resultados: {
             //anubis: { reps: 69 },          // total de reps
-            //osiris: { reps: 150 },         // reps
+            osiris: { reps: 129 },         // reps
             //apofis: { time: "06:10" },     // time o reps
             //final:  { time: "05:30" },     // time o reps
           },
@@ -384,7 +384,7 @@ const SNACI_DATA = {
           box: "Snaci CrossFit",
           resultados: {
             //anubis: { reps: 69 },          // total de reps
-            //osiris: { reps: 150 },         // reps
+            osiris: { reps: 121 },         // reps
             //apofis: { time: "06:10" },     // time o reps
             //final:  { time: "05:30" },     // time o reps
           },
@@ -442,7 +442,7 @@ const SNACI_DATA = {
           nombre: "MAFER CASTILLO",
           box: "Snaci CrossFit",
           resultados: {
-            //anubis: { reps: 69 },          // total de reps
+            anubis: { reps: 72 },          // total de reps
             //osiris: { reps: 150 },         // reps
             //apofis: { time: "06:10" },     // time o reps
             //final:  { time: "05:30" },     // time o reps
@@ -452,7 +452,7 @@ const SNACI_DATA = {
           nombre: "ALEXIA LAGUNAS",
           box: "Snaci CrossFit",
           resultados: {
-            //anubis: { reps: 69 },          // total de reps
+            anubis: { reps: 80 },          // total de reps
             //osiris: { reps: 150 },         // reps
             //apofis: { time: "06:10" },     // time o reps
             //final:  { time: "05:30" },     // time o reps
