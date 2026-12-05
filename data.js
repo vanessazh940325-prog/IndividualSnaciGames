@@ -325,7 +325,7 @@ const SNACI_DATA = {
           box: "Snaci CrossFit",
           resultados: {
             anubis: { reps: 74 },          // total de reps
-            //osiris: { reps: 150 },         // reps
+            osiris: { reps: 159 },         // reps
             //apofis: { time: "06:10" },     // time o reps
             //final:  { time: "05:30" },     // time o reps
           },
@@ -335,7 +335,7 @@ const SNACI_DATA = {
           box: "Snaci CrossFit",
           resultados: {
             anubis: { reps: 68 },          // total de reps
-            //osiris: { reps: 150 },         // reps
+            osiris: { reps: 125 },         // reps
             //apofis: { time: "06:10" },     // time o reps
             //final:  { time: "05:30" },     // time o reps
           },
@@ -345,7 +345,7 @@ const SNACI_DATA = {
           box: "Snaci CrossFit",
           resultados: {
             anubis: { reps: 70 },          // total de reps
-            //osiris: { reps: 150 },         // reps
+            osiris: { reps: 131 },         // reps
             //apofis: { time: "06:10" },     // time o reps
             //final:  { time: "05:30" },     // time o reps
           },
@@ -363,7 +363,7 @@ const SNACI_DATA = {
           nombre: "VÍCTOR ALBARRÁN",
           box: "Dragon Cross",
           resultados: {
-            //anubis: { reps: 69 },          // total de reps
+            anubis: { reps: 62 },          // total de reps
             osiris: { reps: 108 },         // reps
             //apofis: { time: "06:10" },     // time o reps
             //final:  { time: "05:30" },     // time o reps
@@ -373,7 +373,7 @@ const SNACI_DATA = {
           nombre: "DIEGO HIRAM",
           box: "Snaci CrossFit",
           resultados: {
-            //anubis: { reps: 69 },          // total de reps
+            anubis: { reps: 70 },          // total de reps
             osiris: { reps: 129 },         // reps
             //apofis: { time: "06:10" },     // time o reps
             //final:  { time: "05:30" },     // time o reps
@@ -383,7 +383,7 @@ const SNACI_DATA = {
           nombre: "CÉSAR VELASCO",
           box: "Snaci CrossFit",
           resultados: {
-            //anubis: { reps: 69 },          // total de reps
+            anubis: { reps: 82 },          // total de reps
             osiris: { reps: 121 },         // reps
             //apofis: { time: "06:10" },     // time o reps
             //final:  { time: "05:30" },     // time o reps
@@ -443,7 +443,7 @@ const SNACI_DATA = {
           box: "Snaci CrossFit",
           resultados: {
             anubis: { reps: 72 },          // total de reps
-            //osiris: { reps: 150 },         // reps
+            osiris: { reps: 125 },         // reps
             //apofis: { time: "06:10" },     // time o reps
             //final:  { time: "05:30" },     // time o reps
           },
@@ -453,7 +453,7 @@ const SNACI_DATA = {
           box: "Snaci CrossFit",
           resultados: {
             anubis: { reps: 80 },          // total de reps
-            //osiris: { reps: 150 },         // reps
+            osiris: { reps: 117 },         // reps
             //apofis: { time: "06:10" },     // time o reps
             //final:  { time: "05:30" },     // time o reps
           },
