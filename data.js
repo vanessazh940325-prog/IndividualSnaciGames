@@ -147,7 +147,7 @@ const SNACI_DATA = {
           box: "Snaci CrossFit",
           resultados: {
             anubis: { reps: 71 },          // total de reps
-            //osiris: { reps: 150 },         // reps
+            osiris: { reps: 132 },         // reps
             //apofis: { time: "06:10" },     // time o reps
             //final:  { time: "05:30" },     // time o reps
           },
@@ -157,7 +157,7 @@ const SNACI_DATA = {
           box: "Snaci CrossFit",
           resultados: {
             anubis: { reps: 73 },          // total de reps
-            //osiris: { reps: 150 },         // reps
+            osiris: { reps: 127 },         // reps
             //apofis: { time: "06:10" },     // time o reps
             //final:  { time: "05:30" },     // time o reps
           },
@@ -167,7 +167,7 @@ const SNACI_DATA = {
           box: "Lezama Cross",
           resultados: {
             anubis: { reps: 79 },          // total de reps
-            //osiris: { reps: 150 },         // reps
+            osiris: { reps: 151 },         // reps
             //apofis: { time: "06:10" },     // time o reps
             //final:  { time: "05:30" },     // time o reps
           },
@@ -177,7 +177,7 @@ const SNACI_DATA = {
           box: "Snaci CrossFit",
           resultados: {
             anubis: { reps: 71 },          // total de reps
-            //osiris: { reps: 150 },         // reps
+            osiris: { reps: 122 },         // reps
             //apofis: { time: "06:10" },     // time o reps
             //final:  { time: "05:30" },     // time o reps
           },
@@ -275,7 +275,7 @@ const SNACI_DATA = {
           nombre: "OMAR ORTEGA",
           box: "Snaci CrossFit",
           resultados: {
-            //anubis: { reps: 69 },          // total de reps
+            anubis: { reps: 80 },          // total de reps
             osiris: { reps: 152 },         // reps
             //apofis: { time: "06:10" },     // time o reps
             //final:  { time: "05:30" },     // time o reps
@@ -285,7 +285,7 @@ const SNACI_DATA = {
           nombre: "JOHAN ÁLVARES",
           box: "Centuriones",
           resultados: {
-            //anubis: { reps: 69 },          // total de reps
+            anubis: { reps: 73 },          // total de reps
             osiris: { reps: 135 },         // reps
             //apofis: { time: "06:10" },     // time o reps
             //final:  { time: "05:30" },     // time o reps
@@ -295,7 +295,7 @@ const SNACI_DATA = {
           nombre: "JUAN CASTILLO",
           box: "Snaci CrossFit",
           resultados: {
-            //anubis: { reps: 69 },          // total de reps
+            anubis: { reps: 86 },          // total de reps
             osiris: { reps: 157 },         // reps
             //apofis: { time: "06:10" },     // time o reps
             //final:  { time: "05:30" },     // time o reps
@@ -305,7 +305,7 @@ const SNACI_DATA = {
           nombre: "LUIS ÁNGEL VILLEADA",
           box: "Army's Garage",
           resultados: {
-            //anubis: { reps: 69 },          // total de reps
+            anubis: { reps: 92 },          // total de reps
             osiris: { reps: 145 },         // reps
             //apofis: { time: "06:10" },     // time o reps
             //final:  { time: "05:30" },     // time o reps
