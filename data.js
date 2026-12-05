@@ -471,7 +471,7 @@ const SNACI_DATA = {
           nombre: "LÁZARO GERAS",
           box: "Diamond CrossFit",
           resultados: {
-            //anubis: { reps: 69 },          // total de reps
+            anubis: { reps: 73 },          // total de reps
             osiris: { reps: 94 },         // reps
             //apofis: { time: "06:10" },     // time o reps
             //final:  { time: "05:30" },     // time o reps
@@ -481,7 +481,7 @@ const SNACI_DATA = {
           nombre: "ALEJANDRO OJEDA",
           box: "CLF CrossFit",
           resultados: {
-            //anubis: { reps: 69 },          // total de reps
+            anubis: { reps: 72 },          // total de reps
             osiris: { reps: 113 },         // reps
             //apofis: { time: "06:10" },     // time o reps
             //final:  { time: "05:30" },     // time o reps
@@ -491,7 +491,7 @@ const SNACI_DATA = {
           nombre: "ALDO MARTÍNEZ",
           box: "Snaci CrossFit",
           resultados: {
-            //anubis: { reps: 69 },          // total de reps
+            anubis: { reps: 75 },          // total de reps
             osiris: { reps: 118 },         // reps
             //apofis: { time: "06:10" },     // time o reps
             //final:  { time: "05:30" },     // time o reps
@@ -501,7 +501,7 @@ const SNACI_DATA = {
           nombre: "ERNESTO MORALES",
           box: "Snaci CrossFit",
           resultados: {
-            //anubis: { reps: 69 },          // total de reps
+            anubis: { reps: 78 },          // total de reps
             osiris: { reps: 109 },         // reps
             //apofis: { time: "06:10" },     // time o reps
             //final:  { time: "05:30" },     // time o reps
@@ -511,7 +511,7 @@ const SNACI_DATA = {
           nombre: "JULIO MELCHOR",
           box: "Snaci CrossFit",
           resultados: {
-            //anubis: { reps: 69 },          // total de reps
+            anubis: { reps: 71 },          // total de reps
             osiris: { reps: 96 },         // reps
             //apofis: { time: "06:10" },     // time o reps
             //final:  { time: "05:30" },     // time o reps
