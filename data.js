@@ -393,7 +393,7 @@ const SNACI_DATA = {
           nombre: "PEDRO NARVÁEZ",
           box: "Snaci CrossFit",
           resultados: {
-            //anubis: { reps: 69 },          // total de reps
+            anubis: { reps: 73 },          // total de reps
             osiris: { reps: 132 },         // reps
             //apofis: { time: "06:10" },     // time o reps
             //final:  { time: "05:30" },     // time o reps
@@ -403,7 +403,7 @@ const SNACI_DATA = {
           nombre: "ALFREDO LECHUGA",
           box: "Snaci CrossFit",
           resultados: {
-            //anubis: { reps: 69 },          // total de reps
+            anubis: { reps: 76 },          // total de reps
             osiris: { reps: 125 },         // reps
             //apofis: { time: "06:10" },     // time o reps
             //final:  { time: "05:30" },     // time o reps
@@ -413,7 +413,7 @@ const SNACI_DATA = {
           nombre: "LUIS PACHECO",
           box: "Snaci CrossFit",
           resultados: {
-            //anubis: { reps: 69 },          // total de reps
+            anubis: { reps: 73 },          // total de reps
             osiris: { reps: 137 },         // reps
             //apofis: { time: "06:10" },     // time o reps
             //final:  { time: "05:30" },     // time o reps
@@ -423,7 +423,7 @@ const SNACI_DATA = {
           nombre: "KARIN FRAGOSO",
           box: "Pipe Hitter CF",
           resultados: {
-            //anubis: { reps: 69 },          // total de reps
+            anubis: { reps: 70 },          // total de reps
             osiris: { reps: 124 },         // reps
             //apofis: { time: "06:10" },     // time o reps
             //final:  { time: "05:30" },     // time o reps
