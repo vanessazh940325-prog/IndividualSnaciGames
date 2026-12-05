@@ -236,7 +236,7 @@ const SNACI_DATA = {
           box: "Dragon Cross",
           resultados: {
             //anubis: { reps: 69 },          // total de reps
-            osiris: { reps: 187 },         // reps
+            osiris: { reps: 137 },         // reps
             //apofis: { time: "06:10" },     // time o reps
             //final:  { time: "05:30" },     // time o reps
           },
