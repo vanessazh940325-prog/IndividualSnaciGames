@@ -18,17 +18,17 @@
   Esa celda aparece en blanco y no afecta el cálculo de los demás.
   Mientras un atleta no tenga NINGÚN resultado, su puesto se ve como "—".
 
-  Anubis por máx reps de Cluster; Osiris por reps; Apofis por tiempo; Final por anunciar.
+  Anubis por total de reps; Osiris por reps; Apofis por tiempo; Final por anunciar.
 */
 
 // WODs que se usan en todas las categorías.
 // Si una categoría tiene WODs distintos, escribe su propia lista "wods".
 const WODS_2026 = [
   // ANUBIS: Time Cap 7 min → 18 Cal Row, 12 Thrusters (unbroken), 18 Burpees OTR, 9 Cal Row
-  //         y después Max Reps Cluster. Solo cuenta el MÁXIMO de reps de Cluster.
-  { id: "anubis", label: "ANUBIS", tipo: "reps" }, // reps de Cluster
-  // OSIRIS: AFAP 7 min → 12 Pull Ups (Av: 6 BMU / 9 CH2B), luego escalera 3-6-9-12...
-  //         de DB Power Snatch + Box Jump Over (con 8/6 Cal Air Bike). Se anota el total de reps.
+  //         y después Max Reps Cluster. Score = TOTAL de reps (chipper + Cluster). Ej.: 8 de 9 cal → 56.
+  { id: "anubis", label: "ANUBIS", tipo: "reps" }, // total de reps
+  // OSIRIS: AFAP 7 min. Cada ronda: 12 Pull Ups (Av: 6 BMU / 9 C2B) + n DB Power Snatch + n Box + 8/6 cal Air Bike,
+  //         con n = 3, 6, 9, 12... Score = TOTAL de reps (PU + DB + Box + Cal).
   { id: "osiris", label: "OSIRIS", tipo: "reps" },
   // APOFIS: For Time, cap 8 min → escalera de Wall Balls + Shuttle Runs + Carry/HS Walk + 24 Cal SkiErg.
   //         Si termina: { time: "07:12" }. Si no termina en 8 min: { reps: total de reps }.
@@ -56,7 +56,7 @@ const SNACI_DATA = {
           nombre: "REGI NAVA",
           box: "Diamond CrossFit",
           resultados: {
-            //anubis: { reps: 12 },          // máx reps de Cluster
+            //anubis: { reps: 69 },          // total de reps
             //osiris: { reps: 150 },         // reps
             //apofis: { time: "06:10" },     // time o reps
             //final:  { time: "05:30" },     // time o reps
@@ -66,7 +66,7 @@ const SNACI_DATA = {
           nombre: "KARINA ARELLANO",
           box: "Bengala Training",
           resultados: {
-            //anubis: { reps: 12 },          // máx reps de Cluster
+            //anubis: { reps: 69 },          // total de reps
             //osiris: { reps: 150 },         // reps
             //apofis: { time: "06:10" },     // time o reps
             //final:  { time: "05:30" },     // time o reps
@@ -76,7 +76,7 @@ const SNACI_DATA = {
           nombre: "GREYSI ALBARRÁN",
           box: "Dragon Cross",
           resultados: {
-            //anubis: { reps: 12 },          // máx reps de Cluster
+            //anubis: { reps: 69 },          // total de reps
             //osiris: { reps: 150 },         // reps
             //apofis: { time: "06:10" },     // time o reps
             //final:  { time: "05:30" },     // time o reps
@@ -86,7 +86,7 @@ const SNACI_DATA = {
           nombre: "ANGÉLICA LEYVA",
           box: "Dragon Cross",
           resultados: {
-            //anubis: { reps: 12 },          // máx reps de Cluster
+            //anubis: { reps: 69 },          // total de reps
             //osiris: { reps: 150 },         // reps
             //apofis: { time: "06:10" },     // time o reps
             //final:  { time: "05:30" },     // time o reps
@@ -96,7 +96,7 @@ const SNACI_DATA = {
           nombre: "ARACELI CASELIN",
           box: "Snaci CrossFit",
           resultados: {
-            //anubis: { reps: 12 },          // máx reps de Cluster
+            //anubis: { reps: 69 },          // total de reps
             //osiris: { reps: 150 },         // reps
             //apofis: { time: "06:10" },     // time o reps
             //final:  { time: "05:30" },     // time o reps
@@ -106,7 +106,7 @@ const SNACI_DATA = {
           nombre: "MAGALY BENITO",
           box: "Snaci CrossFit",
           resultados: {
-            //anubis: { reps: 12 },          // máx reps de Cluster
+            //anubis: { reps: 69 },          // total de reps
             //osiris: { reps: 150 },         // reps
             //apofis: { time: "06:10" },     // time o reps
             //final:  { time: "05:30" },     // time o reps
@@ -116,7 +116,7 @@ const SNACI_DATA = {
           nombre: "LOREIN ROLDÁN",
           box: "Army's Garage",
           resultados: {
-            //anubis: { reps: 12 },          // máx reps de Cluster
+            //anubis: { reps: 69 },          // total de reps
             //osiris: { reps: 150 },         // reps
             //apofis: { time: "06:10" },     // time o reps
             //final:  { time: "05:30" },     // time o reps
@@ -126,7 +126,7 @@ const SNACI_DATA = {
           nombre: "DIANA ARREDONDO",
           box: "Snaci CrossFit",
           resultados: {
-            //anubis: { reps: 12 },          // máx reps de Cluster
+            //anubis: { reps: 69 },          // total de reps
             //osiris: { reps: 150 },         // reps
             //apofis: { time: "06:10" },     // time o reps
             //final:  { time: "05:30" },     // time o reps
@@ -136,7 +136,7 @@ const SNACI_DATA = {
           nombre: "NORMA RENDÓN",
           box: "Bengala Training",
           resultados: {
-            //anubis: { reps: 12 },          // máx reps de Cluster
+            //anubis: { reps: 69 },          // total de reps
             //osiris: { reps: 150 },         // reps
             //apofis: { time: "06:10" },     // time o reps
             //final:  { time: "05:30" },     // time o reps
@@ -146,7 +146,7 @@ const SNACI_DATA = {
           nombre: "PATRICIA REYES",
           box: "Snaci CrossFit",
           resultados: {
-            //anubis: { reps: 12 },          // máx reps de Cluster
+            //anubis: { reps: 69 },          // total de reps
             //osiris: { reps: 150 },         // reps
             //apofis: { time: "06:10" },     // time o reps
             //final:  { time: "05:30" },     // time o reps
@@ -156,7 +156,7 @@ const SNACI_DATA = {
           nombre: "VICTORIA REYES",
           box: "Snaci CrossFit",
           resultados: {
-            //anubis: { reps: 12 },          // máx reps de Cluster
+            //anubis: { reps: 69 },          // total de reps
             //osiris: { reps: 150 },         // reps
             //apofis: { time: "06:10" },     // time o reps
             //final:  { time: "05:30" },     // time o reps
@@ -166,7 +166,7 @@ const SNACI_DATA = {
           nombre: "FRIDA ALMANZA",
           box: "Lezama Cross",
           resultados: {
-            //anubis: { reps: 12 },          // máx reps de Cluster
+            //anubis: { reps: 69 },          // total de reps
             //osiris: { reps: 150 },         // reps
             //apofis: { time: "06:10" },     // time o reps
             //final:  { time: "05:30" },     // time o reps
@@ -176,7 +176,7 @@ const SNACI_DATA = {
           nombre: "EVELIN TAVARES",
           box: "Snaci CrossFit",
           resultados: {
-            //anubis: { reps: 12 },          // máx reps de Cluster
+            //anubis: { reps: 69 },          // total de reps
             //osiris: { reps: 150 },         // reps
             //apofis: { time: "06:10" },     // time o reps
             //final:  { time: "05:30" },     // time o reps
@@ -195,7 +195,7 @@ const SNACI_DATA = {
           nombre: "MISAR MENDOZA",
           box: "Army's Garage",
           resultados: {
-            //anubis: { reps: 12 },          // máx reps de Cluster
+            //anubis: { reps: 69 },          // total de reps
             //osiris: { reps: 150 },         // reps
             //apofis: { time: "06:10" },     // time o reps
             //final:  { time: "05:30" },     // time o reps
@@ -205,7 +205,7 @@ const SNACI_DATA = {
           nombre: "ELIHÚ RAMÍREZ",
           box: "Beauty",
           resultados: {
-            //anubis: { reps: 12 },          // máx reps de Cluster
+            //anubis: { reps: 69 },          // total de reps
             //osiris: { reps: 150 },         // reps
             //apofis: { time: "06:10" },     // time o reps
             //final:  { time: "05:30" },     // time o reps
@@ -215,7 +215,7 @@ const SNACI_DATA = {
           nombre: "ALAN GUTIÉRREZ",
           box: "Ajolocross",
           resultados: {
-            //anubis: { reps: 12 },          // máx reps de Cluster
+            //anubis: { reps: 69 },          // total de reps
             //osiris: { reps: 150 },         // reps
             //apofis: { time: "06:10" },     // time o reps
             //final:  { time: "05:30" },     // time o reps
@@ -225,7 +225,7 @@ const SNACI_DATA = {
           nombre: "CARLOS REGALADO",
           box: "Snaci CrossFit",
           resultados: {
-            //anubis: { reps: 12 },          // máx reps de Cluster
+            //anubis: { reps: 69 },          // total de reps
             //osiris: { reps: 150 },         // reps
             //apofis: { time: "06:10" },     // time o reps
             //final:  { time: "05:30" },     // time o reps
@@ -235,7 +235,7 @@ const SNACI_DATA = {
           nombre: "KAROL ALBARRÁN",
           box: "Dragon Cross",
           resultados: {
-            //anubis: { reps: 12 },          // máx reps de Cluster
+            //anubis: { reps: 69 },          // total de reps
             //osiris: { reps: 150 },         // reps
             //apofis: { time: "06:10" },     // time o reps
             //final:  { time: "05:30" },     // time o reps
@@ -245,7 +245,7 @@ const SNACI_DATA = {
           nombre: "DANIEL ALBARRÁN",
           box: "Dragon Cross",
           resultados: {
-            //anubis: { reps: 12 },          // máx reps de Cluster
+            //anubis: { reps: 69 },          // total de reps
             //osiris: { reps: 150 },         // reps
             //apofis: { time: "06:10" },     // time o reps
             //final:  { time: "05:30" },     // time o reps
@@ -255,7 +255,7 @@ const SNACI_DATA = {
           nombre: "MIGUEL RENDÓN",
           box: "Bengala Training",
           resultados: {
-            //anubis: { reps: 12 },          // máx reps de Cluster
+            //anubis: { reps: 69 },          // total de reps
             //osiris: { reps: 150 },         // reps
             //apofis: { time: "06:10" },     // time o reps
             //final:  { time: "05:30" },     // time o reps
@@ -265,7 +265,7 @@ const SNACI_DATA = {
           nombre: "MAURICIO RAÚL",
           box: "Snaci CrossFit",
           resultados: {
-            //anubis: { reps: 12 },          // máx reps de Cluster
+            //anubis: { reps: 69 },          // total de reps
             //osiris: { reps: 150 },         // reps
             //apofis: { time: "06:10" },     // time o reps
             //final:  { time: "05:30" },     // time o reps
@@ -275,7 +275,7 @@ const SNACI_DATA = {
           nombre: "OMAR ORTEGA",
           box: "Snaci CrossFit",
           resultados: {
-            //anubis: { reps: 12 },          // máx reps de Cluster
+            //anubis: { reps: 69 },          // total de reps
             //osiris: { reps: 150 },         // reps
             //apofis: { time: "06:10" },     // time o reps
             //final:  { time: "05:30" },     // time o reps
@@ -285,7 +285,7 @@ const SNACI_DATA = {
           nombre: "JOHAN ÁLVARES",
           box: "Centuriones",
           resultados: {
-            //anubis: { reps: 12 },          // máx reps de Cluster
+            //anubis: { reps: 69 },          // total de reps
             //osiris: { reps: 150 },         // reps
             //apofis: { time: "06:10" },     // time o reps
             //final:  { time: "05:30" },     // time o reps
@@ -295,7 +295,17 @@ const SNACI_DATA = {
           nombre: "JUAN CASTILLO",
           box: "Snaci CrossFit",
           resultados: {
-            //anubis: { reps: 12 },          // máx reps de Cluster
+            //anubis: { reps: 69 },          // total de reps
+            //osiris: { reps: 150 },         // reps
+            //apofis: { time: "06:10" },     // time o reps
+            //final:  { time: "05:30" },     // time o reps
+          },
+        },
+        {
+          nombre: "LUIS ÁNGEL VILLEADA",
+          box: "Army's Garage",
+          resultados: {
+            //anubis: { reps: 69 },          // total de reps
             //osiris: { reps: 150 },         // reps
             //apofis: { time: "06:10" },     // time o reps
             //final:  { time: "05:30" },     // time o reps
@@ -314,7 +324,7 @@ const SNACI_DATA = {
           nombre: "DANIELA MARITZA AGUILAR",
           box: "Snaci CrossFit",
           resultados: {
-            //anubis: { reps: 12 },          // máx reps de Cluster
+            //anubis: { reps: 69 },          // total de reps
             //osiris: { reps: 150 },         // reps
             //apofis: { time: "06:10" },     // time o reps
             //final:  { time: "05:30" },     // time o reps
@@ -324,7 +334,7 @@ const SNACI_DATA = {
           nombre: "VALERIA MUÑOZ",
           box: "Snaci CrossFit",
           resultados: {
-            //anubis: { reps: 12 },          // máx reps de Cluster
+            //anubis: { reps: 69 },          // total de reps
             //osiris: { reps: 150 },         // reps
             //apofis: { time: "06:10" },     // time o reps
             //final:  { time: "05:30" },     // time o reps
@@ -334,7 +344,7 @@ const SNACI_DATA = {
           nombre: "NATALIA ROMERO",
           box: "Snaci CrossFit",
           resultados: {
-            //anubis: { reps: 12 },          // máx reps de Cluster
+            //anubis: { reps: 69 },          // total de reps
             //osiris: { reps: 150 },         // reps
             //apofis: { time: "06:10" },     // time o reps
             //final:  { time: "05:30" },     // time o reps
@@ -353,7 +363,7 @@ const SNACI_DATA = {
           nombre: "VÍCTOR ALBARRÁN",
           box: "Dragon Cross",
           resultados: {
-            //anubis: { reps: 12 },          // máx reps de Cluster
+            //anubis: { reps: 69 },          // total de reps
             //osiris: { reps: 150 },         // reps
             //apofis: { time: "06:10" },     // time o reps
             //final:  { time: "05:30" },     // time o reps
@@ -363,7 +373,7 @@ const SNACI_DATA = {
           nombre: "DIEGO HIRAM",
           box: "Snaci CrossFit",
           resultados: {
-            //anubis: { reps: 12 },          // máx reps de Cluster
+            //anubis: { reps: 69 },          // total de reps
             //osiris: { reps: 150 },         // reps
             //apofis: { time: "06:10" },     // time o reps
             //final:  { time: "05:30" },     // time o reps
@@ -373,7 +383,7 @@ const SNACI_DATA = {
           nombre: "CÉSAR VELASCO",
           box: "Snaci CrossFit",
           resultados: {
-            //anubis: { reps: 12 },          // máx reps de Cluster
+            //anubis: { reps: 69 },          // total de reps
             //osiris: { reps: 150 },         // reps
             //apofis: { time: "06:10" },     // time o reps
             //final:  { time: "05:30" },     // time o reps
@@ -383,7 +393,7 @@ const SNACI_DATA = {
           nombre: "PEDRO NARVÁEZ",
           box: "Snaci CrossFit",
           resultados: {
-            //anubis: { reps: 12 },          // máx reps de Cluster
+            //anubis: { reps: 69 },          // total de reps
             //osiris: { reps: 150 },         // reps
             //apofis: { time: "06:10" },     // time o reps
             //final:  { time: "05:30" },     // time o reps
@@ -393,7 +403,7 @@ const SNACI_DATA = {
           nombre: "ALFREDO LECHUGA",
           box: "Snaci CrossFit",
           resultados: {
-            //anubis: { reps: 12 },          // máx reps de Cluster
+            //anubis: { reps: 69 },          // total de reps
             //osiris: { reps: 150 },         // reps
             //apofis: { time: "06:10" },     // time o reps
             //final:  { time: "05:30" },     // time o reps
@@ -403,7 +413,17 @@ const SNACI_DATA = {
           nombre: "LUIS PACHECO",
           box: "Snaci CrossFit",
           resultados: {
-            //anubis: { reps: 12 },          // máx reps de Cluster
+            //anubis: { reps: 69 },          // total de reps
+            //osiris: { reps: 150 },         // reps
+            //apofis: { time: "06:10" },     // time o reps
+            //final:  { time: "05:30" },     // time o reps
+          },
+        },
+        {
+          nombre: "KARIN FRAGOSO",
+          box: "Pipe Hitter CF",
+          resultados: {
+            //anubis: { reps: 69 },          // total de reps
             //osiris: { reps: 150 },         // reps
             //apofis: { time: "06:10" },     // time o reps
             //final:  { time: "05:30" },     // time o reps
@@ -422,7 +442,7 @@ const SNACI_DATA = {
           nombre: "MAFER CASTILLO",
           box: "Snaci CrossFit",
           resultados: {
-            //anubis: { reps: 12 },          // máx reps de Cluster
+            //anubis: { reps: 69 },          // total de reps
             //osiris: { reps: 150 },         // reps
             //apofis: { time: "06:10" },     // time o reps
             //final:  { time: "05:30" },     // time o reps
@@ -432,7 +452,7 @@ const SNACI_DATA = {
           nombre: "ALEXIA LAGUNAS",
           box: "Snaci CrossFit",
           resultados: {
-            //anubis: { reps: 12 },          // máx reps de Cluster
+            //anubis: { reps: 69 },          // total de reps
             //osiris: { reps: 150 },         // reps
             //apofis: { time: "06:10" },     // time o reps
             //final:  { time: "05:30" },     // time o reps
@@ -451,7 +471,7 @@ const SNACI_DATA = {
           nombre: "LÁZARO GERAS",
           box: "Diamond CrossFit",
           resultados: {
-            //anubis: { reps: 12 },          // máx reps de Cluster
+            //anubis: { reps: 69 },          // total de reps
             //osiris: { reps: 150 },         // reps
             //apofis: { time: "06:10" },     // time o reps
             //final:  { time: "05:30" },     // time o reps
@@ -461,7 +481,7 @@ const SNACI_DATA = {
           nombre: "ALEJANDRO OJEDA",
           box: "CLF CrossFit",
           resultados: {
-            //anubis: { reps: 12 },          // máx reps de Cluster
+            //anubis: { reps: 69 },          // total de reps
             //osiris: { reps: 150 },         // reps
             //apofis: { time: "06:10" },     // time o reps
             //final:  { time: "05:30" },     // time o reps
@@ -471,7 +491,7 @@ const SNACI_DATA = {
           nombre: "ALDO MARTÍNEZ",
           box: "Snaci CrossFit",
           resultados: {
-            //anubis: { reps: 12 },          // máx reps de Cluster
+            //anubis: { reps: 69 },          // total de reps
             //osiris: { reps: 150 },         // reps
             //apofis: { time: "06:10" },     // time o reps
             //final:  { time: "05:30" },     // time o reps
@@ -481,7 +501,7 @@ const SNACI_DATA = {
           nombre: "ERNESTO MORALES",
           box: "Snaci CrossFit",
           resultados: {
-            //anubis: { reps: 12 },          // máx reps de Cluster
+            //anubis: { reps: 69 },          // total de reps
             //osiris: { reps: 150 },         // reps
             //apofis: { time: "06:10" },     // time o reps
             //final:  { time: "05:30" },     // time o reps
@@ -491,7 +511,7 @@ const SNACI_DATA = {
           nombre: "JULIO MELCHOR",
           box: "Snaci CrossFit",
           resultados: {
-            //anubis: { reps: 12 },          // máx reps de Cluster
+            //anubis: { reps: 69 },          // total de reps
             //osiris: { reps: 150 },         // reps
             //apofis: { time: "06:10" },     // time o reps
             //final:  { time: "05:30" },     // time o reps
@@ -523,14 +543,14 @@ const SNACI_AGENDA = {
     "principiantes-varonil": [
       ["MISAR MENDOZA", "ELIHÚ RAMÍREZ", "ALAN GUTIÉRREZ", "CARLOS REGALADO"],
       ["KAROL ALBARRÁN", "DANIEL ALBARRÁN", "MIGUEL RENDÓN", "MAURICIO RAÚL"],
-      ["OMAR ORTEGA", "JOHAN ÁLVARES", "JUAN CASTILLO"],
+      ["OMAR ORTEGA", "JOHAN ÁLVARES", "JUAN CASTILLO", "LUIS ÁNGEL VILLEADA"],
     ],
     "intermedios-femenil": [
       ["DANIELA MARITZA AGUILAR", "VALERIA MUÑOZ", "NATALIA ROMERO"],
     ],
     "intermedios-varonil": [
       ["VÍCTOR ALBARRÁN", "DIEGO HIRAM", "CÉSAR VELASCO"],
-      ["PEDRO NARVÁEZ", "ALFREDO LECHUGA", "LUIS PACHECO"],
+      ["PEDRO NARVÁEZ", "ALFREDO LECHUGA", "LUIS PACHECO", "KARIN FRAGOSO"],
     ],
     "avanzados-femenil": [
       ["MAFER CASTILLO", "ALEXIA LAGUNAS"],
