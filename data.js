@@ -365,7 +365,7 @@ const SNACI_DATA = {
           resultados: {
             anubis: { reps: 62 },          // total de reps
             osiris: { reps: 108 },         // reps
-            //apofis: { time: "06:10" },     // time o reps
+            apofis: { reps: 96 },     // time o reps
             //final:  { time: "05:30" },     // time o reps
           },
         },
@@ -375,7 +375,7 @@ const SNACI_DATA = {
           resultados: {
             anubis: { reps: 70 },          // total de reps
             osiris: { reps: 129 },         // reps
-            //apofis: { time: "06:10" },     // time o reps
+            apofis: { reps: 112 },     // time o reps
             //final:  { time: "05:30" },     // time o reps
           },
         },
@@ -385,7 +385,7 @@ const SNACI_DATA = {
           resultados: {
             anubis: { reps: 82 },          // total de reps
             osiris: { reps: 121 },         // reps
-            //apofis: { time: "06:10" },     // time o reps
+            apofis: { time: "06:47" },     // time o reps
             //final:  { time: "05:30" },     // time o reps
           },
         },
