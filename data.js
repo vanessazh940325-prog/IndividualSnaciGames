@@ -394,7 +394,7 @@ const SNACI_DATA = {
           box: "Snaci CrossFit",
           resultados: {
             //anubis: { reps: 69 },          // total de reps
-            //osiris: { reps: 150 },         // reps
+            osiris: { reps: 132 },         // reps
             //apofis: { time: "06:10" },     // time o reps
             //final:  { time: "05:30" },     // time o reps
           },
@@ -404,7 +404,7 @@ const SNACI_DATA = {
           box: "Snaci CrossFit",
           resultados: {
             //anubis: { reps: 69 },          // total de reps
-            //osiris: { reps: 150 },         // reps
+            osiris: { reps: 125 },         // reps
             //apofis: { time: "06:10" },     // time o reps
             //final:  { time: "05:30" },     // time o reps
           },
@@ -414,7 +414,7 @@ const SNACI_DATA = {
           box: "Snaci CrossFit",
           resultados: {
             //anubis: { reps: 69 },          // total de reps
-            //osiris: { reps: 150 },         // reps
+            osiris: { reps: 137 },         // reps
             //apofis: { time: "06:10" },     // time o reps
             //final:  { time: "05:30" },     // time o reps
           },
@@ -424,7 +424,7 @@ const SNACI_DATA = {
           box: "Pipe Hitter CF",
           resultados: {
             //anubis: { reps: 69 },          // total de reps
-            //osiris: { reps: 150 },         // reps
+            osiris: { reps: 124 },         // reps
             //apofis: { time: "06:10" },     // time o reps
             //final:  { time: "05:30" },     // time o reps
           },
